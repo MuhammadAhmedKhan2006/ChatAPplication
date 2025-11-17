@@ -1,0 +1,93 @@
+# ninja log v6
+2181	8831	7849400465285296	CMakeFiles/ChatApp.dir/loadingwindow.cpp.obj	b0aebada765c40f8
+1340	6677	7849416367200502	CMakeFiles/ChatApp.dir/signupwindow.cpp.obj	6c7800966c1596ed
+71	1387	7849827545864846	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+71	1387	7849827545864846	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+71	1387	7849827545864846	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+71	1387	7849827545864846	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+1681	6517	7849402182596935	CMakeFiles/ChatApp.dir/main.cpp.obj	506135c9eaa7d49b
+1389	7728	7849827548233339	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+2185	8820	7849400465324114	CMakeFiles/ChatApp.dir/tokenmanager.cpp.obj	8115cd2a76f27b6d
+1346	6785	7849416367260341	CMakeFiles/ChatApp.dir/loginwindow.cpp.obj	6e871413432a5625
+1397	7953	7849827548308330	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+1484	7292	7849806047423818	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1393	7620	7849827548268423	CMakeFiles/ChatApp.dir/mainwindow.cpp.obj	968b4439f114dcb8
+1402	7481	7849827548358170	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+7953	8914	7849827613869801	ChatApp.exe	692a3b9bd39cb850
+118	1408	7849834268127499	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+118	1408	7849834268127499	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+118	1408	7849834268127499	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+118	1408	7849834268127499	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1423	6147	7849834270022441	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1418	6932	7849834269972578	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+1410	7614	7849834269902753	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1414	7950	7849834269932842	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+7950	9070	7849834335297826	ChatApp.exe	692a3b9bd39cb850
+111	1345	7849841271174979	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+111	1345	7849841271174979	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+111	1345	7849841271174979	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+111	1345	7849841271174979	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1361	7069	7849841272661005	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1357	7826	7849841272631078	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+1350	7997	7849841272551286	CMakeFiles/ChatApp.dir/mainwindow.cpp.obj	968b4439f114dcb8
+1347	8269	7849841272521371	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1353	8558	7849841272581217	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+62	1300	7849843327109937	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+62	1300	7849843327109937	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+62	1300	7849843327109937	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+62	1300	7849843327109937	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1312	6142	7849843329024796	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1308	6630	7849843328984905	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+1301	7477	7849843328905121	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1305	7609	7849843328945003	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+7609	8530	7849843391986397	ChatApp.exe	692a3b9bd39cb850
+35	1251	7849847423905800	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+35	1251	7849847423905800	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+35	1251	7849847423905800	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+35	1251	7849847423905800	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1263	6499	7849847425661087	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1259	6524	7849847425621189	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+1252	7408	7849847425551380	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1256	7643	7849847425581291	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+7643	8719	7849847489460418	ChatApp.exe	692a3b9bd39cb850
+37	1379	7849853405843163	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+37	1379	7849853405843163	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+37	1379	7849853405843163	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+37	1379	7849853405843163	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1396	7226	7849853407758044	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1392	8117	7849853407708183	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+1383	8359	7849853407628918	CMakeFiles/ChatApp.dir/mainwindow.cpp.obj	968b4439f114dcb8
+1380	8963	7849853407598468	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1387	8995	7849853407668309	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+8995	9999	7849853483746747	ChatApp.exe	692a3b9bd39cb850
+62	317	7849901756230063	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+62	317	7849901756230063	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+62	317	7849901756230063	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+62	317	7849901756230063	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+321	3971	7849901758823104	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+318	4936	7849901758793196	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+4936	5839	7849901804969665	ChatApp.exe	692a3b9bd39cb850
+47	1057	7849909584473033	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+47	1057	7849909584473033	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+47	1057	7849909584473033	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+47	1057	7849909584473033	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1068	5570	7849909585580067	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1065	6407	7849909585540180	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+1058	7045	7849909585480337	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1061	7245	7849909585510249	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+7245	8094	7849909647344859	ChatApp.exe	692a3b9bd39cb850
+100	1458	7849913467170018	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+100	1458	7849913467170018	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+100	1458	7849913467170018	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+100	1458	7849913467170018	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1489	6136	7849913470022385	CMakeFiles/ChatApp.dir/messagemanager.cpp.obj	6c971a6d59e410ca
+1462	7784	7849913469756971	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1469	7832	7849913469822900	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+58	1553	7849914036888417	ChatApp_autogen/timestamp	2caac946e6b8f3fc
+58	1553	7849914036888417	ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+58	1553	7849914036888417	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/timestamp	2caac946e6b8f3fc
+58	1553	7849914036888417	C:/Users/LAPTOP LAB/Downloads/ChatApp/ChatApp/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/ChatApp_autogen/mocs_compilation.cpp	2caac946e6b8f3fc
+1562	6558	7849914038952493	CMakeFiles/ChatApp.dir/chatwindow.cpp.obj	e25dd81c60fe4293
+1554	7166	7849914038872711	CMakeFiles/ChatApp.dir/ChatApp_autogen/mocs_compilation.cpp.obj	36fd772c06e35265
+1558	7297	7849914038912602	CMakeFiles/ChatApp.dir/contactswindow.cpp.obj	ee6224b2402276d
+7298	8266	7849914096309076	ChatApp.exe	692a3b9bd39cb850
